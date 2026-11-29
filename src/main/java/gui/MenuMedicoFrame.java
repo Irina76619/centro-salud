@@ -17,7 +17,7 @@ public class MenuMedicoFrame extends javax.swing.JFrame {
         this.sistema = sistema;
         this.medico = medico;
 
-        setTitle("MediCare Java - Médico");
+        setTitle("HistoriaViva - Médico");
         lblBienvenida.setText("Bienvenido(a) Dr(a). " + medico.getNombreCompleto()
                 + "  |  Especialidad: " + medico.getEspecialidad().getNombre());
         pack();
@@ -36,7 +36,7 @@ public class MenuMedicoFrame extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        lblBienvenida.setText("BIENVENIDO");
+        lblBienvenida.setText("BIENVENIDO a HistoriaViva");
 
         btnMisCitas.setText("Mis citas");
         btnMisCitas.addActionListener(new java.awt.event.ActionListener() {
@@ -73,25 +73,26 @@ public class MenuMedicoFrame extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(105, 105, 105)
-                        .addComponent(lblBienvenida, javax.swing.GroupLayout.PREFERRED_SIZE, 299, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(190, 190, 190)
-                        .addComponent(btnCerrarSesion, javax.swing.GroupLayout.PREFERRED_SIZE, 130, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
                         .addGap(205, 205, 205)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                             .addComponent(btnMisCitas, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(btnMiHorario)
-                            .addComponent(btnHistorial))))
-                .addContainerGap(104, Short.MAX_VALUE))
+                            .addComponent(btnHistorial)))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(190, 190, 190)
+                        .addComponent(btnCerrarSesion, javax.swing.GroupLayout.PREFERRED_SIZE, 130, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(188, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addGap(0, 0, Short.MAX_VALUE)
+                .addComponent(lblBienvenida, javax.swing.GroupLayout.PREFERRED_SIZE, 285, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(16, 16, 16)
+                .addGap(47, 47, 47)
                 .addComponent(lblBienvenida)
-                .addGap(43, 43, 43)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(btnMisCitas)
                 .addGap(31, 31, 31)
                 .addComponent(btnMiHorario)

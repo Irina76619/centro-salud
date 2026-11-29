@@ -21,7 +21,7 @@ public class MenuAdminFrame extends javax.swing.JFrame {
         this.sistema = sistema;
         this.admin = admin;
 
-        setTitle("MediCare Java - Administrativo");
+        setTitle("HistoriaViva - Administrativo");
         setSize(1000, 600);
         setLocationRelativeTo(null);
         lblBienvenida.setText("Bienvenido(a): " + admin.getNombreCompleto());
@@ -68,7 +68,7 @@ public class MenuAdminFrame extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        lblBienvenida.setText("BIENVENIDO");
+        lblBienvenida.setText("BIENVENIDO a HistoriaViva");
 
         btnCerrarSesion.setText("Cerrar sesión");
         btnCerrarSesion.addActionListener(new java.awt.event.ActionListener() {
@@ -83,10 +83,12 @@ public class MenuAdminFrame extends javax.swing.JFrame {
             jpanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jpanelLayout.createSequentialGroup()
                 .addGap(339, 339, 339)
-                .addGroup(jpanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(lblBienvenida, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnCerrarSesion))
+                .addComponent(btnCerrarSesion)
                 .addContainerGap(353, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jpanelLayout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(lblBienvenida, javax.swing.GroupLayout.PREFERRED_SIZE, 304, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jpanelLayout.setVerticalGroup(
             jpanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
